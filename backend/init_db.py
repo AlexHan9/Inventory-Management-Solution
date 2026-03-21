@@ -36,6 +36,7 @@ def init_db():
     # We will just seed a few dummy rows for demonstration if the items table is empty
     if db.query(Item).count() == 0:
         sample_data = [
+            {"Lotteria": "100010", "Lotteria2": "100010", "Lotte int'l": "15000018", "Item name(Eng)": "Ketchup 9g x 1000ea", "Item name(Kor)": "케찹 9g x 1000ea", "$Case/Price": 45.0, "On hand(case)": 50},
             {"Lotteria": "L001", "Lotteria2": "L2001", "Lotte int'l": "INT001", "Item name(Eng)": "Burger Patty", "Item name(Kor)": "버거 패티", "$Case/Price": 50.0, "On hand(case)": 10},
             {"Lotteria": "L002", "Lotteria2": "L2002", "Lotte int'l": "INT002", "Item name(Eng)": "French Fries", "Item name(Kor)": "감자튀김", "$Case/Price": 30.0, "On hand(case)": 20},
         ]
