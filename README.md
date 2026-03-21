@@ -35,6 +35,10 @@ The database is pre-seeded with sample data and the following test users:
 * **Admin** (Manager): `admin` / `admin123`
 * **Orderer** (Staff): `staff` / `staff123`
 
+### Initial Data Seeding
+Upon first startup, the database is automatically seeded with mandatory initial inventory items, including:
+* **Ketchup** (Lotteria Code: 100010, Lotte int'l Code: 15000018) - Initial On Hand: 50 cases.
+
 ## Application Structure
 * `/frontend`: Contains the Next.js application, including the Staff Dashboard (Order Entry) and Admin Dashboard (Audit Trail & Stock Reconciliation).
 * `/backend`: Contains the FastAPI application, database schemas, Pydantic models, auth logic, and the initialization script.
